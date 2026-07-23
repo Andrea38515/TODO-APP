@@ -1,36 +1,21 @@
-import TaskList from "./components/TaskList";
+import TaskList from './components/TaskList'
+import TaskItem from './components/TaskItem'
 
-const tasks = [
-  {
+import './App.css'
+
+function App  () {
+
+  const tarea = {
     id: 1,
-    title: "Estudiar React",
-    description: "Repasar componentes y props",
-    completed: false,
-  },
-  {
-    id: 2,
-    title: "Hacer ejercicio",
-    description: "30 minutos de caminata",
     completed: true,
-  },
-];
-
-function App() {
-  const handleToggleComplete = (id) => {
-    console.log("Completar tarea:", id);
-  };
-
-  const handleDelete = (id) => {
-    console.log("Eliminar tarea:", id);
-  };
-
-  return (
-    <TaskList
-      tasks={tasks}
-      onToggleComplete={handleToggleComplete}
-      onDelete={handleDelete}
-    />
-  );
+    title: "Tarea 1"
+  }
+return(
+  <>
+    <TaskList/>
+    <TaskItem task={tarea}/>
+  </>
+)
 }
 
-export default App;
+export default App
