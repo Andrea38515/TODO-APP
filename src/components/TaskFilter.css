@@ -1,0 +1,27 @@
+.task-filter {
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.task-filter__input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.task-filter__input::placeholder {
+  color: #999;
+}
+
+.task-filter__input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.25);
+}
