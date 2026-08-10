@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Tema oscuro */
+body.dark-theme {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+}
+
+/* Contenedor del botón */
+.theme-toggle {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px;
+}
+
+/* Botón */
+.theme-button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.theme-button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.theme-button:active {
+  transform: scale(0.98);
+}
+
+/* Cambia el color del botón cuando el tema es oscuro */
+body.dark-theme .theme-button {
+  background-color: #f0ad4e;
+  color: #222;
+}
+
+body.dark-theme .theme-button:hover {
+  background-color: #ec971f;
+}
