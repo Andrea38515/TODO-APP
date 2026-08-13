@@ -1,0 +1,77 @@
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.task-actions__button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.task-actions__button:hover {
+  transform: translateY(-1px);
+}
+
+.task-actions__button:active {
+  transform: translateY(0);
+}
+
+.task-actions__button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}
+
+.task-actions__button--complete {
+  color: #166534;
+  background-color: #dcfce7;
+}
+
+.task-actions__button--complete:hover {
+  background-color: #bbf7d0;
+}
+
+.task-actions__button--undo {
+  color: #92400e;
+  background-color: #fef3c7;
+}
+
+.task-actions__button--undo:hover {
+  background-color: #fde68a;
+}
+
+.task-actions__button--edit {
+  color: #1d4ed8;
+  background-color: #dbeafe;
+}
+
+.task-actions__button--edit:hover {
+  background-color: #bfdbfe;
+}
+
+.task-actions__button--delete {
+  color: #b91c1c;
+  background-color: #fee2e2;
+}
+
+.task-actions__button--delete:hover {
+  background-color: #fecaca;
+}
+
+@media (max-width: 600px) {
+  .task-actions {
+    width: 100%;
+  }
+
+  .task-actions__button {
+    flex: 1;
+  }
+}
